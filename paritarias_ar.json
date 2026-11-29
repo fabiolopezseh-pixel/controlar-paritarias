@@ -1,5 +1,5 @@
 {
-  "version": "2026.11",
+  "version": "2026.11.29",
   "actividades": {
     "Sanidad (FATSA)": {
       "icon": "medkit",
@@ -12,11 +12,11 @@
           "horasMes": "192",
           "divisorVac": "25",
           "categorias": {
-            "Profesional Farmacéutico": "2382621",
-            "1ra Cat (Chofer / Expedición)": "1980000",
-            "2da Cat (Preparador / Empaque)": "1810000",
-            "3ra Cat (Operario / Maestranza)": "1720000",
-            "Cadete / Ingresante": "1623475"
+            "Profesional Farmacéutico": "2522423",
+            "1ra Cat (Chofer / Expedición)": "2101971",
+            "2da Cat (Preparador / Empaque)": "1959712",
+            "3ra Cat (Operario / Maestranza)": "1829608",
+            "Cadete / Ingresante": "1718734"
           }
         },
         "Sanidad - Laboratorios (CCT 42/89)": {
@@ -75,7 +75,7 @@
           "horasMes": "200",
           "divisorVac": "25",
           "categorias": {
-            "Administrativo A / Inicial": "1167781",
+            "Administrativo A / Inicial": "1246664",
             "Cajero / Vendedor B": "1194044",
             "Vendedor D / Admin Especializado": "1218519",
             "Auxiliar Especializado": "1180274",
