@@ -1,5 +1,5 @@
 {
-  "version": "2026.11.29",
+  "version": "2026.12.06",
   "actividades": {
     "Sanidad (FATSA)": {
       "icon": "medkit",
@@ -169,6 +169,120 @@
             "Conductor de Reparto": "1330000",
             "Clarkista / Maquinista": "1290000",
             "Peón Operativo de Cargas": "1210000"
+          }
+        }
+      }
+    },
+    "Gastronomía y Hotelería": {
+      "icon": "restaurant",
+      "convenios": {
+        "Gastronómicos UTHGRA (CCT 389/04)": {
+          "porcAntiguedad": "1",
+          "porcPresentismo": "10",
+          "porcNocturnidad": "30",
+          "porcSindicato": "2.5",
+          "horasMes": "200",
+          "divisorVac": "25",
+          "categorias": {
+            "Jefe de Cocina / Encargado": "1380000",
+            "Cocinero / Mozo": "1190000",
+            "Cajero / Recepcionista": "1140000",
+            "Ayudante de Cocina / Bachero": "1020000"
+          }
+        }
+      }
+    },
+    "Industria de la Alimentación": {
+      "icon": "fast-food",
+      "convenios": {
+        "Alimentación FTIA (CCT 244/94)": {
+          "porcAntiguedad": "1",
+          "porcPresentismo": "15",
+          "porcNocturnidad": "30",
+          "porcSindicato": "2.5",
+          "horasMes": "192",
+          "divisorVac": "25",
+          "categorias": {
+            "Oficial Especializado": "1420000",
+            "Oficial General": "1310000",
+            "Operario Calificado": "1210000",
+            "Operario General / Empaque": "1120000"
+          }
+        }
+      }
+    },
+    "Bancarios": {
+      "icon": "cash",
+      "convenios": {
+        "La Bancaria (CCT 18/75)": {
+          "porcAntiguedad": "1.5",
+          "porcPresentismo": "10",
+          "porcNocturnidad": "30",
+          "porcSindicato": "2",
+          "horasMes": "160",
+          "divisorVac": "25",
+          "categorias": {
+            "Jefe de Departamento": "2450000",
+            "Oficial de Negocios / Analista": "2150000",
+            "Cajero / Administrativo": "1920000",
+            "Inicial / Maestranza": "1780000"
+          }
+        }
+      }
+    },
+    "Automotriz y Mecánica": {
+      "icon": "car-sport",
+      "convenios": {
+        "Mecánicos SMATA (CCT 27/88)": {
+          "porcAntiguedad": "1.5",
+          "porcPresentismo": "10",
+          "porcNocturnidad": "30",
+          "porcSindicato": "3",
+          "horasMes": "192",
+          "divisorVac": "25",
+          "categorias": {
+            "Oficial Múltiple Superior": "1520000",
+            "Oficial Especializado": "1380000",
+            "Medio Oficial Mecánico": "1240000",
+            "Peón / Lavador": "1110000"
+          }
+        }
+      }
+    },
+    "Encargados de Edificios": {
+      "icon": "business",
+      "convenios": {
+        "SUTERH (CCT 589/10)": {
+          "porcAntiguedad": "2",
+          "porcPresentismo": "10",
+          "porcNocturnidad": "30",
+          "porcSindicato": "2.5",
+          "horasMes": "200",
+          "divisorVac": "25",
+          "categorias": {
+            "Encargado Permanente (1ra Cat)": "1290000",
+            "Encargado Permanente (2da Cat)": "1210000",
+            "Ayudante Permanente": "1140000",
+            "Personal de Vigilancia Nocturna": "1180000"
+          }
+        }
+      }
+    },
+    "Estaciones de Servicio": {
+      "icon": "flame",
+      "convenios": {
+        "SOESGyPE (CCT 371/03)": {
+          "porcAntiguedad": "2",
+          "porcPresentismo": "8",
+          "porcNocturnidad": "30",
+          "porcSindicato": "2.5",
+          "horasMes": "200",
+          "divisorVac": "25",
+          "categorias": {
+            "Encargado de Turno": "1280000",
+            "Administrativo": "1210000",
+            "Operario de Playa": "1160000",
+            "Operario de Tienda / Minimercado": "1130000"
           }
         }
       }
