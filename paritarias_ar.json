@@ -288,4 +288,42 @@
       }
     }
   }
-}
+},
+"Industria Gráfica": {
+      "icon": "print",
+      "convenios": {
+        "Gráficos FGB (CCT 60/89)": {
+          "porcAntiguedad": "1",
+          "porcPresentismo": "10",
+          "porcNocturnidad": "30",
+          "porcSindicato": "2.5",
+          "horasMes": "192",
+          "divisorVac": "25",
+          "categorias": {
+            "Oficial Especializado (Cat 10)": "1480000",
+            "Oficial Maquinista (Cat 8)": "1350000",
+            "Medio Oficial (Cat 5)": "1210000",
+            "Ayudante / Inicial (Cat 1)": "1080000"
+          }
+        }
+      }
+    },
+    "Trabajo Agrario": {
+      "icon": "leaf",
+      "convenios": {
+        "Agrícolas UATRE (Ley 26.727)": {
+          "porcAntiguedad": "1",
+          "porcPresentismo": "10",
+          "porcNocturnidad": "30",
+          "porcSindicato": "2",
+          "horasMes": "200",
+          "divisorVac": "25",
+          "categorias": {
+            "Conductor Tractorista / Maquinista": "1240000",
+            "Peón Especializado": "1150000",
+            "Peón General": "1090000",
+            "Personal Administrativo Rural": "1180000"
+          }
+        }
+      }
+    }
