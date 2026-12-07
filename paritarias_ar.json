@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.06",
+  "version": "2026.12.06.1",
   "actividades": {
     "Sanidad (FATSA)": {
       "icon": "medkit",
@@ -286,10 +286,8 @@
           }
         }
       }
-    }
-  }
-},
-"Industria Gráfica": {
+    },
+    "Industria Gráfica": {
       "icon": "print",
       "convenios": {
         "Gráficos FGB (CCT 60/89)": {
@@ -327,3 +325,5 @@
         }
       }
     }
+  }
+}
