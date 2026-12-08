@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.06.1",
+  "version": "2026.12.08",
   "actividades": {
     "Sanidad (FATSA)": {
       "icon": "medkit",
@@ -319,7 +319,7 @@
           "categorias": {
             "Conductor Tractorista / Maquinista": "1240000",
             "Peón Especializado": "1150000",
-            "Peón General": "1090000",
+            "Peón General": "1289520",
             "Personal Administrativo Rural": "1180000"
           }
         }
