@@ -1,63 +1,151 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es-AR">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Política de Privacidad - ControlAR</title>
   <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --accent: #38bdf8;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+    }
+    * {
+      box-sizing: border-box;
+    }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #0B0F19;
-      color: #E2E8F0;
-      line-height: 1.65;
       margin: 0;
       padding: 24px 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
     }
     .container {
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
-      background-color: #151D2F;
-      border: 1px solid #23304A;
+      background-color: var(--card);
+      border: 1px solid var(--border);
       border-radius: 14px;
-      padding: 28px 24px;
+      padding: 36px 32px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
     }
-    h1 { color: #38BDF8; font-size: 24px; margin-top: 0; }
-    h2 { color: #F8FAFC; font-size: 17px; margin-top: 24px; border-bottom: 1px solid #23304A; padding-bottom: 6px; }
-    p, li { color: #CBD5E1; font-size: 14px; }
-    .meta { font-size: 12px; color: #94A3B8; margin-bottom: 20px; }
-    a { color: #38BDF8; }
+    h1 {
+      margin-top: 0;
+      margin-bottom: 8px;
+      font-size: 1.85rem;
+      color: var(--accent);
+    }
+    .meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      font-size: 1.2rem;
+      color: #f9fafb;
+      border-bottom: 1px solid var(--border);
+    }
+    p, li {
+      color: #d1d5db;
+      font-size: 0.98rem;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    strong {
+      color: #ffffff;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 600px) {
+      .container {
+        padding: 24px 18px;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+    }
   </style>
 </head>
 <body>
-  <div class="container">
+  <main class="container">
     <h1>Política de Privacidad — ControlAR</h1>
-    <p class="meta"><strong>Desarrollador:</strong> FGL Studio &nbsp;|&nbsp; <strong>Última actualización:</strong> Diciembre 2026</p>
+    <p class="meta">Desarrollador: FGL Studio &nbsp;|&nbsp; Última actualización: Diciembre 2026</p>
 
-    <p>En <strong>ControlAR</strong> respetamos tu privacidad. Esta Política de Privacidad explica qué datos recopilamos, cómo se utilizan y qué opciones tienes sobre tu información al usar nuestra aplicación móvil.</p>
+    <p>
+      En <strong>ControlAR</strong> respetamos tu privacidad. Esta Política de Privacidad explica qué datos recopilamos, cómo se utilizan y qué opciones tienes sobre tu información al usar nuestra aplicación móvil.
+    </p>
 
     <h2>1. Información que recopilamos</h2>
     <ul>
-      <li><strong>Datos de cuenta (opcionales):</strong> Si decides registrarte o iniciar sesión, recopilamos tu nombre y dirección de correo electrónico únicamente para autenticar tu cuenta y permitir la recuperación de contraseña mediante <strong>Supabase Auth</strong>. También puedes usar la app en Modo Offline sin crear cuenta.</li>
-      <li><strong>Datos laborales y salariales:</strong> Las jornadas trabajadas, horas extras, convenios colectivos, categorías, conceptos variables e historial de períodos se almacenan <strong>exclusivamente de forma local</strong> en la memoria de tu dispositivo.</li>
+      <li>
+        <strong>Datos de cuenta (opcionales):</strong> Si decides registrarte o iniciar sesión, recopilamos tu nombre y dirección de correo electrónico únicamente para autenticar tu cuenta y permitir la recuperación de contraseña mediante <strong>Supabase Auth</strong>. También puedes usar la app en Modo Offline sin crear cuenta.
+      </li>
+      <li>
+        <strong>Datos laborales, salariales y de perfil profesional:</strong> Las jornadas trabajadas, horas extras, convenios colectivos, categorías, conceptos variables, historial de períodos, datos de currículum vitae (CV) y seguimiento de postulaciones se almacenan <strong>exclusivamente de forma local</strong> en la memoria de tu dispositivo.
+      </li>
     </ul>
 
     <h2>2. Uso de la información y terceros</h2>
-    <p>ControlAR <strong>no vende, alquila ni comparte</strong> tus datos personales ni salariales con empleadores, agencias publicitarias ni terceros. Los datos de autenticación viajan cifrados en tránsito hacia los servidores de Supabase con el único fin de gestionar el acceso seguro a tu cuenta.</p>
+    <p>
+      ControlAR <strong>no vende, alquila ni comparte</strong> tus datos personales, salariales ni profesionales con empleadores, agencias publicitarias ni terceros. Los datos de autenticación viajan cifrados en tránsito hacia los servidores de Supabase con el único fin de gestionar el acceso seguro a tu cuenta.
+    </p>
 
-    <h2>3. Seguridad y autenticación biométrica</h2>
-    <p>Opcionalmente puedes activar el bloqueo con huella digital o reconocimiento facial. Esta verificación se procesa íntegramente a través del sistema operativo y el hardware seguro de tu teléfono; ControlAR nunca accede ni almacena tus datos biométricos.</p>
+    <h2>3. Inteligencia Artificial y procesamiento de documentos</h2>
+    <p>
+      ControlAR incorpora funciones opcionales asistidas por Inteligencia Artificial (impulsadas mediante APIs de modelos de lenguaje de <strong>Google Gemini</strong> a través de infraestructura segura en Supabase) con el único propósito de:
+    </p>
+    <ul>
+      <li>Analizar y optimizar la redacción de currículums vitae (CV) para superar sistemas de selección (ATS).</li>
+      <li>Generar sugerencias de mensajes de postulación y preguntas de práctica para entrevistas laborales.</li>
+      <li>Auditar recibos de sueldo aportados por el usuario frente a los cálculos paritarios de la aplicación.</li>
+    </ul>
+    <p>
+      <strong>Consentimiento y tratamiento efímero:</strong> Ningún dato, texto o documento se envía a servicios de Inteligencia Artificial de manera automática o en segundo plano. El envío ocurre exclusivamente cuando el usuario presiona de forma explícita los botones de análisis, optimización o auditoría. Los documentos adjuntos (PDF, DOCX o fotografías de recibos) se transmiten cifrados mediante protocolo HTTPS y se procesan de forma transitoria únicamente para generar la respuesta solicitada en pantalla, sin almacenarse permanentemente ni utilizarse para perfilado publicitario.
+    </p>
 
-    <h2>4. Copias de seguridad y exportación</h2>
-    <p>La aplicación te permite exportar voluntariamente tus datos en formato JSON (copia de seguridad) y recibos simulados en PDF. El resguardo y destino de los archivos que decidas compartir depende exclusivamente de ti.</p>
+    <h2>4. Permisos del dispositivo (Cámara, Archivos y Biometría)</h2>
+    <ul>
+      <li>
+        <strong>Cámara y Galería:</strong> Se solicitan únicamente cuando el usuario decide capturar una fotografía de su recibo de sueldo para auditarlo o seleccionar una imagen de perfil.
+      </li>
+      <li>
+        <strong>Almacenamiento y Documentos:</strong> Se utiliza exclusivamente para importar archivos de CV o recibos elegidos por el usuario y para exportar reportes, recibos o currículums en formato PDF en el propio dispositivo.
+      </li>
+      <li>
+        <strong>Seguridad y autenticación biométrica:</strong> Opcionalmente puedes activar el bloqueo o ingreso rápido con huella digital o reconocimiento facial. Esta verificación se procesa íntegramente a través del sistema operativo y el hardware seguro de tu teléfono; ControlAR nunca accede ni almacena tus datos biométricos.
+      </li>
+    </ul>
 
-    <h2>5. Eliminación de cuenta y datos</h2>
-    <p>Puedes eliminar tu cuenta y borrar permanentemente todos los registros almacenados en tu dispositivo en cualquier momento ingresando al menú desplegable (☰) dentro de la aplicación y seleccionando <strong>"Eliminar Cuenta y Datos"</strong>.</p>
+    <h2>5. Copias de seguridad y exportación</h2>
+    <p>
+      La aplicación te permite exportar voluntariamente tus datos en formato JSON (copia de seguridad), recibos simulados en PDF y tu currículum vitae en formato PDF ATS. El resguardo y destino de los archivos que decidas compartir depende exclusivamente de ti.
+    </p>
 
-    <h2>6. Naturaleza informativa de los cálculos</h2>
-    <p>ControlAR es una herramienta independiente de asistencia y simulación salarial para trabajadores en la República Argentina. Los importes generados son estimativos según los parámetros cargados por el usuario y no reemplazan el recibo de sueldo oficial emitido por el empleador.</p>
+    <h2>6. Eliminación de cuenta y datos</h2>
+    <p>
+      Puedes eliminar tu cuenta y borrar permanentemente todos los registros almacenados en tu dispositivo en cualquier momento ingresando al menú desplegable (☰) dentro de la aplicación y seleccionando <strong>"Eliminar Cuenta y Datos"</strong>.
+    </p>
 
     <h2>7. Contacto</h2>
-    <p>Si tienes consultas sobre esta Política de Privacidad o deseas solicitar asistencia sobre tus datos, puedes escribirnos al correo de soporte publicado en la ficha de <strong>FGL Studio</strong> en Google Play Store.</p>
-  </div>
+    <p>
+      Si tienes dudas, consultas o solicitudes sobre esta Política de Privacidad o el tratamiento de tus datos, puedes comunicarte con el desarrollador (<strong>FGL Studio</strong>) a través del correo electrónico de soporte publicado en la ficha oficial de Google Play Store.
+    </p>
+  </main>
 </body>
 </html>
