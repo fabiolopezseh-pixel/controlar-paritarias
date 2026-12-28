@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.08",
+  "version": "2026.12.28",
   "actividades": {
     "Sanidad (FATSA)": {
       "icon": "medkit",
@@ -75,7 +75,7 @@
           "horasMes": "200",
           "divisorVac": "25",
           "categorias": {
-            "Administrativo A / Inicial": "1246664",
+            "Administrativo A / Inicial": "1291680",
             "Cajero / Vendedor B": "1194044",
             "Vendedor D / Admin Especializado": "1218519",
             "Auxiliar Especializado": "1180274",
